@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday Rupa 🎀❤️</title>
+<style>
+  :root{--bg1:#ffdde1;--bg2:#ee9ca7;--card:#fff8fb}
+  *{box-sizing:border-box}
+  body{margin:0;font-family: system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; 
+       background: radial-gradient(circle at 10% 20%, var(--bg1), var(--bg2) 60%);
+       color:#222;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+  .card{width:100%;max-width:900px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.95));
+        border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,0.12);overflow:hidden;padding:28px}
+  header{display:flex;align-items:center;gap:18px}
+  .balloon{width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+           background:conic-gradient(from 180deg,#fff6, #ffb3c6);font-size:48px}
+  h1{margin:0;font-size:28px}
+  .wish{font-weight:700;color:#a4004b}
+  .sub{margin-top:8px;color:#444}
+  .letter{margin-top:20px;background:linear-gradient(180deg,#fff,#fff8);padding:18px;border-radius:12px;border:1px solid #ffe6f0}
+  .letter p{margin:0 0 12px 0;line-height:1.5}
+  .footer{margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .qr{width:128px;height:128px;border-radius:12px;overflow:hidden;background:#fff;padding:8px}
+  .btn{background:#a4004b;color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+  @media (max-width:560px){.card{padding:18px}.balloon{width:72px;height:72px;font-size:36px}}
+</style>
+</head>
+<body>
+  <div class="card" role="main">
+    <header>
+      <div class="balloon" aria-hidden="true">🎈</div>
+      <div>
+        <h1>Happy Birthday, <span class="wish">Rupa</span> 🎀❤️</h1>
+        <div class="sub">My wife — <strong>meri jaan</strong>. This page is made with love especially for you.</div>
+      </div>
+    </header>
+
+    <section class="letter" aria-label="Birthday letter">
+      <p>मेरी प्यारी रूपा,</p>
+      <p>तुम्हारे बिना मेरी दुनिया अधूरी है। हर सुबह तुम्हारी मुस्कान के साथ रोशन होती है और हर शाम तुम्हारे साथ खुशी से भर जाती है। आज का दिन तुम्हारे नाम — तुम्हारी हंसी, तुम्हारी खुशियाँ और तुम्हारी सारी इच्छाएँ पूरी हों।</p>
+      <p>Happy Birthday to the most wonderful wife — my best friend and my heart. 🎂</p>
+      <p>With all my love, <br><strong>— आपकी मेरी जान</strong></p>
+    </section>
+
+    <div class="footer">
+      <div>
+        <a class="btn" href="#" onclick="downloadThis()" role="button">Download this page</a>
+      </div>
+      <div style="flex:1"></div>
+      <div class="qr" title="Scan to open this page">
+        <img id="qrimg" src="birthday_rupa_qr.png" alt="QR code" style="width:100%;height:100%;object-fit:contain;border-radius:8px" />
+      </div>
+    </div>
+  </div>
+
+<script>
+// Download the current page as an HTML file when user clicks
+function downloadThis(){
+  const content = `<!doctype html>` + document.documentElement.innerHTML;
+  const blob = new Blob([content], {type: 'text/html;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'birthday_rupa.html';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
